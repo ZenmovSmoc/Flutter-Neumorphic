@@ -178,7 +178,7 @@ class NeumorphicAppBarState extends State<NeumorphicAppBar> {
 
     Widget? title = widget.title;
     if (title != null) {
-      final AppBarTheme appBarTheme = AppBarTheme.of(context);
+      final dynamic appBarTheme = AppBarTheme.of(context);
       title = DefaultTextStyle(
         style: Theme.of(context).textTheme.headlineSmall!,
         softWrap: false,
